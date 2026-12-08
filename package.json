@@ -10,6 +10,6 @@
 		"lint:css": "wp-scripts lint-style"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "36.0.0"
+		"@wordpress/scripts": "37.3.0"
 	}
 }
